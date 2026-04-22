@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CBSE Results</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f2f2;
+}
+
+.topbar {
+  background: #19b3b3;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.card {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+h2 {
+  text-align: center;
+  font-size: 20px;
+}
+
+.line {
+  height: 1px;
+  background: #ccc;
+  margin: 15px 0;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.captcha {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.captcha-box {
+  background: navy;
+  color: white;
+  padding: 5px 10px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  margin-right: 10px;
+}
+
+.submit {
+  background: #007bff;
+}
+
+.reset {
+  background: red;
+}
+
+.disclaimer {
+  margin-top: 20px;
+  font-size: 13px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  https://cbseresults.nic.in
+  <div class="subtitle">Examination Results 2025</div>
+</div>
+
+<div class="card">
+
+<h2>Senior School Certificate Examination (Class XII) Results 2025</h2>
+
+<div class="line"></div>
+
+<label>Enter Your Roll Number :</label>
+<input id="roll" placeholder="Roll Number">
+
+<label>Enter School No. :</label>
+<input id="school" placeholder="School Number">
+
+<label>Enter Admit Card ID : <span style="color:blue">(as given on your admit card)</span></label>
+<input id="admit" placeholder="Admit Card Id">
+
+<label>Enter Security Pin <span style="color:blue">(case sensitive)</span></label>
+<input placeholder="Security Pin">
+
+<div class="captcha">
+  <div class="captcha-box">RNNW49</div>
+  <span>🔄</span>
+</div>
+
+<div class="buttons">
+  <button class="submit" onclick="getResult()">Submit</button>
+  <button class="reset" onclick="location.reload()">Reset</button>
+</div>
+
+<div class="line"></div>
+
+<div class="disclaimer">
+<b>Disclaimer :</b> Neither NIC nor CBSE is responsible for any inadvertent error...
+</div>
+
+</div>
+
+<script>
+function getResult() {
+  const roll = document.getElementById("roll").value.trim();
+  const school = document.getElementById("school").value.trim();
+  const admit = document.getElementById("admit").value.trim();
+
+  if (roll === "21720159" && school === "60483" && admit === "AA596013") {
+    window.location.href = "/result.html?roll=" + roll;
+  } else {
+    alert("Wrong info filled");
+  }
+}
+</script>
+
+</body>
+</html>

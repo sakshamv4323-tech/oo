@@ -1,0 +1,17 @@
+{
+  "21720159": {
+    "name": "MAHI",
+    "mother": "SANEH LATA",
+    "father": "MOHIT KUMAR",
+    "school": "GARGI GIRLS SCHOOL J POCKET GANGA NGR MEERUT UP",
+    "subjects": [
+      { "code": "301", "name": "ENGLISH CORE", "theory": 72, "practical": 20, "marks": 92, "grade": "A1" },
+      { "code": "041", "name": "MATHEMATICS", "theory": 56, "practical": 20, "marks": 76, "grade": "A2" },
+      { "code": "042", "name": "PHYSICS", "theory": 40, "practical": 30, "marks": 70, "grade": "B1" },
+      { "code": "043", "name": "CHEMISTRY", "theory": 59, "practical": 30, "marks": 89, "grade": "A1" },
+      { "code": "034", "name": "HINDUSTANI MUSIC VOCAL", "theory": 26, "practical": 69, "marks": 95, "grade": "A1" },
+      { "code": "048", "name": "PHYSICAL EDUCATION", "theory": 59, "practical": 30, "marks": 89, "grade": "A2" }
+    ],
+    "result": "PASS"
+  }
+}
